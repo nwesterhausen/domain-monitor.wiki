@@ -7,7 +7,7 @@ You can run domain monitor with a compose file. The only import things to keep t
 | Port | 3124 |
 | Volume | /app/data |
 
-## Example Compose File
+Example Compose File:
 
 ```yaml
 services:
