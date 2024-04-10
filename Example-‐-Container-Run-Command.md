@@ -4,8 +4,6 @@ The easiest way to run domain-monitor is with a container, via Docker or Podman.
 
 Container images are available on both [ghrc.io](https://github.com/nwesterhausen/domain-monitor/pkgs/container/domain-monitor) and [docker.io](https://hub.docker.com/repository/docker/nwesterhausen/domain-monitor), for convenience. 
 
-## Example
-
 To get started, run the server and it can be configured on the web interface:
 
 ```sh
