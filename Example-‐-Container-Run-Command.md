@@ -1,10 +1,10 @@
-# Usage
+# Running as a Container
 
 The easiest way to run domain-monitor is with a container, via Docker or Podman.
 
 Container images are available on both [ghrc.io]() and [docker.io](), for convenience. 
 
-## Getting Started
+## Example
 
 To get started, run the server and it can be configured on the web interface:
 
