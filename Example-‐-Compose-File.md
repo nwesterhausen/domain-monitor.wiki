@@ -2,10 +2,10 @@
 
 You can run domain monitor with a compose file. The only import things to keep track of:
 
-| | Value |
+| | Default Value |
 | --- | --- |
-| Port | 3124 (by default) |
-| Volume | /app/data (by default) |
+| Port | 3124 |
+| Volume | /app/data |
 
 ## Example Compose File
 
