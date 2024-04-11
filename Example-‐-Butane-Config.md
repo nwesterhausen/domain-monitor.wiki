@@ -1,6 +1,7 @@
 An example butane file, ready for ignition. This is extremely basic and exposes the server on HTTP port 80 of the core server.
 
 ```yaml
+# domain-monitor.butane
 variant: fcos
 version: 1.5.0
 
